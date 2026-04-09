@@ -1,0 +1,163 @@
+/* Fonte nativa do sistema, similar à Inter — sem necessidade de internet */
+
+/* Remove margens/paddings padrão do navegador em todos os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo do cabeçalho: fundo azul claro, espaçamento e sombra sutil */
+header {
+    background-color: #e8f4fd;
+    padding: 14px 32px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Alinha logo e links na mesma linha */
+header nav {
+    display: flex;
+    align-items: center;
+}
+
+/* Logo circular e tamanho fixo */
+header nav img {
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+}
+
+/* Links centralizados com espaçamento entre eles */
+.nav-links {
+    display: flex;
+    gap: 32px;
+    flex: 1;
+    justify-content: center;
+}
+
+/* Estilo dos links: cor escura, sem sublinhado, fonte Inter */
+header nav a {
+    color: #1a1a1a;
+    text-decoration: none;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: color 0.2s;
+}
+
+/* Muda a cor do link ao passar o mouse */
+header nav a:hover {
+    color: #1a73e8;
+}
+
+/* Garante que links dentro de parágrafos fiquem na mesma linha */
+p a {
+    display: inline;
+}
+
+/* Seção Sobre */
+#sobre {
+    padding: 64px 24px;
+}
+
+.sobre-container {
+    max-width: 860px;
+    padding: 0 24px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #222;
+}
+
+.sobre-container h2 {
+    font-size: 1.8rem;
+    color: #36629b;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+}
+
+.sobre-container > p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+    color: #444;
+}
+
+.sobre-container a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.sobre-container a:hover {
+    text-decoration: underline;
+}
+
+/* Cards Missão e Visão */
+.sobre-cards {
+    display: flex;
+    gap: 24px;
+    margin: 32px 0;
+}
+
+.sobre-card {
+    flex: 1;
+    border-top: 3px solid #1a73e8;
+    padding: 20px 0;
+}
+
+.sobre-card h3 {
+    color: #222;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.sobre-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* Subtítulos internos */
+.sobre-subtitulo {
+    font-size: 1rem;
+    color: #222;
+    margin: 36px 0 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+}
+
+/* Lista de valores */
+.sobre-valores {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sobre-valores li {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #444;
+    padding-left: 12px;
+    border-left: 2px solid #1a73e8;
+}
+
+/* Lista o que oferecemos */
+.sobre-oferecemos {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.sobre-oferecemos li {
+    font-size: 15px;
+    color: #444;
+    padding-left: 12px;
+    border-left: 2px solid #1a73e8;
+}
